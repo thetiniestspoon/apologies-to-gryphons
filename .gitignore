@@ -1,0 +1,10 @@
+# Secrets
+.env
+.env.*
+
+# Build tools with embedded keys
+generate-image.py
+
+# OS
+.DS_Store
+Thumbs.db
